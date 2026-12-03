@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-02T01:19:05.775Z",
+ "synced": "2026-12-03T06:19:39.986Z",
  "source": "api",
  "clients": [
   {
@@ -11,12 +11,11 @@
    "plan": "SaaS · activated",
    "onboarded": "2026-01-27",
    "website": "https://culpepperlawgroup.com",
-   "totalContacts": 3454,
+   "totalContacts": 3458,
    "leads": {
-    "d30": 221,
-    "prev30": 107,
+    "d30": 211,
+    "prev30": 118,
     "trend": [
-     3,
      2,
      0,
      2,
@@ -28,8 +27,8 @@
      0,
      3,
      1,
-     0,
      1,
+     0,
      0,
      2,
      4,
@@ -44,14 +43,15 @@
      0,
      0,
      2,
-     14,
-     4
+     15,
+     4,
+     2
     ],
     "trendPartial": true,
     "sources": [
      [
       "Manual entry",
-      62
+      63
      ],
      [
       "Unattributed",
@@ -59,7 +59,7 @@
      ],
      [
       "Facebook / Meta Ads",
-      15
+      14
      ],
      [
       "Form",
@@ -69,25 +69,25 @@
     "topCampaign": null
    },
    "pipeline": {
-    "open": 1295,
-    "openValueSample": 247000,
+    "open": 1253,
+    "openValueSample": 229000,
     "openSampleSize": 100,
-    "won30": 196,
-    "lost30": 71,
-    "wonValue": 489747,
-    "avgDaysToClose": 2,
-    "stalled": 66,
+    "won30": 200,
+    "lost30": 76,
+    "wonValue": 479747,
+    "avgDaysToClose": 1,
+    "stalled": 67,
     "stalledSampled": true,
-    "noValueCount": 70,
+    "noValueCount": 72,
     "noValueSample": 100,
     "stages": [
      [
       "Family Law",
-      52
+      53
      ],
      [
       "Personal Injury",
-      26
+      24
      ],
      [
       "Real Estate",
@@ -100,6 +100,10 @@
      [
       "Unqualified Leads Pipeline",
       3
+     ],
+     [
+      "Culpepper PI - Meta Ads",
+      1
      ]
     ]
    },
@@ -122,7 +126,7 @@
     "domainAuth": null
    },
    "comms": {
-    "smsSent": 33,
+    "smsSent": 34,
     "smsFailed": 0,
     "smsFailRate": 0,
     "callTotal": 14,
@@ -131,7 +135,7 @@
     "callFailRate": 28.6,
     "avgCallSec": 81,
     "shortCalls": 2,
-    "emailSent": 340,
+    "emailSent": 339,
     "conversationsSampled": 100,
     "error": null
    },

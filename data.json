@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-03T06:19:39.986Z",
+ "synced": "2026-12-04T07:32:39.524Z",
  "source": "api",
  "clients": [
   {
@@ -11,12 +11,11 @@
    "plan": "SaaS · activated",
    "onboarded": "2026-01-27",
    "website": "https://culpepperlawgroup.com",
-   "totalContacts": 3458,
+   "totalContacts": 3462,
    "leads": {
-    "d30": 211,
-    "prev30": 118,
+    "d30": 199,
+    "prev30": 132,
     "trend": [
-     2,
      0,
      2,
      2,
@@ -45,17 +44,18 @@
      2,
      15,
      4,
+     2,
      2
     ],
     "trendPartial": true,
     "sources": [
      [
       "Manual entry",
-      63
+      64
      ],
      [
       "Unattributed",
-      20
+      19
      ],
      [
       "Facebook / Meta Ads",
@@ -69,25 +69,25 @@
     "topCampaign": null
    },
    "pipeline": {
-    "open": 1253,
-    "openValueSample": 229000,
+    "open": 1248,
+    "openValueSample": 211000,
     "openSampleSize": 100,
-    "won30": 200,
-    "lost30": 76,
+    "won30": 203,
+    "lost30": 77,
     "wonValue": 479747,
     "avgDaysToClose": 1,
-    "stalled": 67,
+    "stalled": 66,
     "stalledSampled": true,
-    "noValueCount": 72,
+    "noValueCount": 74,
     "noValueSample": 100,
     "stages": [
      [
       "Family Law",
-      53
+      55
      ],
      [
       "Personal Injury",
-      24
+      22
      ],
      [
       "Real Estate",
@@ -119,14 +119,14 @@
     "emailValidity": 100,
     "emailCoverage": 82,
     "invalidEmails": 0,
-    "missingEmails": 622,
+    "missingEmails": 623,
     "bounceRate": null,
     "smsOptOutRate": null,
     "a2p": null,
     "domainAuth": null
    },
    "comms": {
-    "smsSent": 34,
+    "smsSent": 38,
     "smsFailed": 0,
     "smsFailRate": 0,
     "callTotal": 14,
@@ -135,7 +135,7 @@
     "callFailRate": 28.6,
     "avgCallSec": 81,
     "shortCalls": 2,
-    "emailSent": 339,
+    "emailSent": 349,
     "conversationsSampled": 100,
     "error": null
    },

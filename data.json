@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-08T01:20:07.293Z",
+ "synced": "2026-12-08T17:42:41.169Z",
  "source": "api",
  "clients": [
   {
@@ -11,41 +11,41 @@
    "plan": "SaaS · activated",
    "onboarded": "2026-01-27",
    "website": "https://culpepperlawgroup.com",
-   "totalContacts": 3467,
+   "totalContacts": 3470,
    "leads": {
-    "d30": 168,
+    "d30": 170,
     "prev30": 125,
     "trend": [
      0,
-     1,
-     3,
-     0,
-     3,
-     1,
-     0,
-     1,
-     0,
      2,
+     2,
+     0,
+     3,
+     1,
+     1,
+     0,
+     1,
+     1,
      4,
-     0,
-     39,
-     0,
+     9,
+     30,
      1,
-     14,
-     3,
-     8,
-     0,
-     0,
-     0,
-     2,
-     14,
+     10,
      4,
+     9,
+     2,
+     0,
+     0,
+     2,
+     11,
+     6,
+     2,
+     2,
      3,
-     2,
-     2,
+     1,
      0,
      0,
-     1
+     3
     ],
     "trendPartial": true,
     "sources": [
@@ -63,22 +63,22 @@
      ],
      [
       "Form",
-      3
+      4
      ]
     ],
     "topCampaign": null
    },
    "pipeline": {
-    "open": 1250,
-    "openValueSample": 211000,
+    "open": 1252,
+    "openValueSample": 202000,
     "openSampleSize": 100,
     "won30": 205,
     "lost30": 76,
     "wonValue": 470747,
     "avgDaysToClose": 1,
-    "stalled": 69,
+    "stalled": 67,
     "stalledSampled": true,
-    "noValueCount": 74,
+    "noValueCount": 75,
     "noValueSample": 100,
     "stages": [
      [
@@ -87,7 +87,7 @@
      ],
      [
       "Personal Injury",
-      22
+      21
      ],
      [
       "Real Estate",
@@ -103,7 +103,7 @@
      ],
      [
       "Culpepper PI - Meta Ads",
-      1
+      2
      ]
     ]
    },
@@ -117,25 +117,25 @@
    },
    "deliver": {
     "emailValidity": 100,
-    "emailCoverage": 83,
+    "emailCoverage": 84,
     "invalidEmails": 0,
-    "missingEmails": 589,
+    "missingEmails": 555,
     "bounceRate": null,
     "smsOptOutRate": null,
     "a2p": null,
     "domainAuth": null
    },
    "comms": {
-    "smsSent": 47,
-    "smsFailed": 1,
-    "smsFailRate": 2.1,
+    "smsSent": 45,
+    "smsFailed": 2,
+    "smsFailRate": 4.4,
     "callTotal": 15,
     "callFailed": 4,
     "callAnswered": 10,
     "callFailRate": 26.7,
     "avgCallSec": 75,
     "shortCalls": 2,
-    "emailSent": 366,
+    "emailSent": 368,
     "conversationsSampled": 100,
     "error": null
    },

@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-08T17:42:41.169Z",
+ "synced": "2026-12-09T03:16:01.120Z",
  "source": "api",
  "clients": [
   {
@@ -11,40 +11,40 @@
    "plan": "SaaS · activated",
    "onboarded": "2026-01-27",
    "website": "https://culpepperlawgroup.com",
-   "totalContacts": 3470,
+   "totalContacts": 3471,
    "leads": {
-    "d30": 170,
-    "prev30": 125,
+    "d30": 171,
+    "prev30": 124,
     "trend": [
-     0,
-     2,
-     2,
+     1,
+     3,
      0,
      3,
      1,
-     1,
      0,
      1,
-     1,
+     0,
+     2,
      4,
-     9,
-     30,
+     0,
+     39,
+     0,
      1,
-     10,
-     4,
-     9,
-     2,
-     0,
-     0,
-     2,
-     11,
-     6,
-     2,
-     2,
+     14,
      3,
+     8,
+     0,
+     0,
+     0,
+     2,
+     15,
+     4,
+     2,
+     2,
+     2,
+     0,
+     0,
      1,
-     0,
-     0,
      3
     ],
     "trendPartial": true,
@@ -69,25 +69,25 @@
     "topCampaign": null
    },
    "pipeline": {
-    "open": 1252,
-    "openValueSample": 202000,
+    "open": 1253,
+    "openValueSample": 193000,
     "openSampleSize": 100,
     "won30": 205,
     "lost30": 76,
     "wonValue": 470747,
     "avgDaysToClose": 1,
-    "stalled": 67,
+    "stalled": 66,
     "stalledSampled": true,
-    "noValueCount": 75,
+    "noValueCount": 76,
     "noValueSample": 100,
     "stages": [
      [
       "Family Law",
-      55
+      56
      ],
      [
       "Personal Injury",
-      21
+      20
      ],
      [
       "Real Estate",
@@ -108,8 +108,8 @@
     ]
    },
    "speed": {
-    "avgFirstResponseMin": 53,
-    "pctUnder5": 40
+    "avgFirstResponseMin": 79,
+    "pctUnder5": 33
    },
    "appts": {
     "booked30": null,
@@ -126,16 +126,16 @@
     "domainAuth": null
    },
    "comms": {
-    "smsSent": 45,
+    "smsSent": 48,
     "smsFailed": 2,
-    "smsFailRate": 4.4,
-    "callTotal": 15,
+    "smsFailRate": 4.2,
+    "callTotal": 14,
     "callFailed": 4,
-    "callAnswered": 10,
-    "callFailRate": 26.7,
-    "avgCallSec": 75,
+    "callAnswered": 9,
+    "callFailRate": 28.6,
+    "avgCallSec": 81,
     "shortCalls": 2,
-    "emailSent": 368,
+    "emailSent": 371,
     "conversationsSampled": 100,
     "error": null
    },

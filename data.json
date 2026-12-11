@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-10T13:09:30.910Z",
+ "synced": "2026-12-11T08:55:24.548Z",
  "source": "api",
  "clients": [
   {
@@ -11,12 +11,11 @@
    "plan": "SaaS · activated",
    "onboarded": "2026-01-27",
    "website": "https://culpepperlawgroup.com",
-   "totalContacts": 3598,
+   "totalContacts": 3601,
    "leads": {
-    "d30": 169,
-    "prev30": 126,
+    "d30": 168,
+    "prev30": 152,
     "trend": [
-     2,
      0,
      3,
      1,
@@ -28,21 +27,22 @@
      0,
      39,
      0,
-     10,
-     5,
+     1,
+     14,
      3,
      8,
      0,
      0,
      0,
-     10,
-     7,
+     2,
+     15,
      4,
      2,
      2,
      2,
      0,
      0,
+     2,
      2,
      2,
      2
@@ -69,8 +69,8 @@
     "topCampaign": null
    },
    "pipeline": {
-    "open": 1255,
-    "openValueSample": 184000,
+    "open": 1257,
+    "openValueSample": 175000,
     "openSampleSize": 100,
     "won30": 205,
     "lost30": 76,
@@ -78,7 +78,7 @@
     "avgDaysToClose": 1,
     "stalled": 65,
     "stalledSampled": true,
-    "noValueCount": 77,
+    "noValueCount": 78,
     "noValueSample": 100,
     "stages": [
      [
@@ -87,7 +87,7 @@
      ],
      [
       "Personal Injury",
-      20
+      19
      ],
      [
       "Real Estate",
@@ -98,12 +98,12 @@
       8
      ],
      [
-      "Unqualified Leads Pipeline",
+      "Culpepper PI - Meta Ads",
       3
      ],
      [
-      "Culpepper PI - Meta Ads",
-      2
+      "Unqualified Leads Pipeline",
+      3
      ]
     ]
    },
@@ -119,23 +119,23 @@
     "emailValidity": 100,
     "emailCoverage": 66,
     "invalidEmails": 0,
-    "missingEmails": 1223,
+    "missingEmails": 1224,
     "bounceRate": null,
     "smsOptOutRate": null,
     "a2p": null,
     "domainAuth": null
    },
    "comms": {
-    "smsSent": 39,
-    "smsFailed": 2,
-    "smsFailRate": 5.1,
+    "smsSent": 35,
+    "smsFailed": 0,
+    "smsFailRate": 0,
     "callTotal": 0,
     "callFailed": 0,
     "callAnswered": 0,
     "callFailRate": null,
     "avgCallSec": null,
     "shortCalls": 0,
-    "emailSent": 168,
+    "emailSent": 178,
     "conversationsSampled": 100,
     "error": null
    },

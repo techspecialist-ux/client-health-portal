@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-12T05:10:57.182Z",
+ "synced": "2026-12-12T21:37:24.195Z",
  "source": "api",
  "clients": [
   {
@@ -16,14 +16,13 @@
     "d30": 141,
     "prev30": 176,
     "trend": [
-     3,
-     1,
-     1,
-     0,
-     0,
      2,
-     4,
      0,
+     1,
+     0,
+     1,
+     4,
+     1,
      39,
      0,
      1,
@@ -34,18 +33,19 @@
      0,
      0,
      2,
-     15,
+     14,
      4,
      2,
      2,
-     2,
+     3,
      0,
      0,
      1,
      3,
      2,
      1,
-     2
+     2,
+     0
     ],
     "trendPartial": true,
     "sources": [
@@ -76,7 +76,7 @@
     "lost30": 76,
     "wonValue": 470747,
     "avgDaysToClose": 1,
-    "stalled": 65,
+    "stalled": 66,
     "stalledSampled": true,
     "noValueCount": 78,
     "noValueSample": 100,

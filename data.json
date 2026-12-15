@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-14T03:19:26.040Z",
+ "synced": "2026-12-15T00:38:41.292Z",
  "source": "api",
  "clients": [
   {
@@ -16,7 +16,6 @@
     "d30": 114,
     "prev30": 166,
     "trend": [
-     0,
      1,
      0,
      2,
@@ -32,9 +31,9 @@
      0,
      0,
      2,
-     15,
+     14,
      4,
-     2,
+     3,
      2,
      2,
      0,
@@ -45,7 +44,8 @@
      1,
      2,
      0,
-     2
+     2,
+     0
     ],
     "trendPartial": true,
     "sources": [
@@ -126,7 +126,7 @@
     "domainAuth": null
    },
    "comms": {
-    "smsSent": 34,
+    "smsSent": 35,
     "smsFailed": 0,
     "smsFailRate": 0,
     "callTotal": 0,
@@ -135,7 +135,7 @@
     "callFailRate": null,
     "avgCallSec": null,
     "shortCalls": 0,
-    "emailSent": 209,
+    "emailSent": 210,
     "conversationsSampled": 100,
     "error": null
    },

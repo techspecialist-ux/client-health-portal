@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-15T00:38:41.292Z",
+ "synced": "2026-12-16T01:56:07.387Z",
  "source": "api",
  "clients": [
   {
@@ -11,12 +11,11 @@
    "plan": "SaaS · activated",
    "onboarded": "2026-01-27",
    "website": "https://culpepperlawgroup.com",
-   "totalContacts": 3604,
+   "totalContacts": 3609,
    "leads": {
-    "d30": 114,
-    "prev30": 166,
+    "d30": 117,
+    "prev30": 164,
     "trend": [
-     1,
      0,
      2,
      4,
@@ -31,8 +30,8 @@
      0,
      0,
      2,
-     14,
-     4,
+     15,
+     3,
      3,
      2,
      2,
@@ -45,13 +44,14 @@
      2,
      0,
      2,
-     0
+     0,
+     3
     ],
     "trendPartial": true,
     "sources": [
      [
       "Manual entry",
-      64
+      65
      ],
      [
       "Unattributed",
@@ -59,7 +59,7 @@
      ],
      [
       "Facebook / Meta Ads",
-      13
+      12
      ],
      [
       "Form",
@@ -69,16 +69,16 @@
     "topCampaign": null
    },
    "pipeline": {
-    "open": 1259,
-    "openValueSample": 175000,
+    "open": 1262,
+    "openValueSample": 157000,
     "openSampleSize": 100,
     "won30": 206,
     "lost30": 76,
     "wonValue": 470747,
     "avgDaysToClose": 1,
-    "stalled": 65,
+    "stalled": 63,
     "stalledSampled": true,
-    "noValueCount": 78,
+    "noValueCount": 80,
     "noValueSample": 100,
     "stages": [
      [
@@ -87,7 +87,7 @@
      ],
      [
       "Personal Injury",
-      19
+      17
      ],
      [
       "Real Estate",
@@ -95,7 +95,7 @@
      ],
      [
       "Bankruptcy Pipeline",
-      8
+      10
      ],
      [
       "Culpepper PI - Meta Ads",
@@ -117,16 +117,16 @@
    },
    "deliver": {
     "emailValidity": 100,
-    "emailCoverage": 66,
+    "emailCoverage": 68,
     "invalidEmails": 0,
-    "missingEmails": 1225,
+    "missingEmails": 1155,
     "bounceRate": null,
     "smsOptOutRate": null,
     "a2p": null,
     "domainAuth": null
    },
    "comms": {
-    "smsSent": 35,
+    "smsSent": 40,
     "smsFailed": 0,
     "smsFailRate": 0,
     "callTotal": 0,
@@ -135,7 +135,7 @@
     "callFailRate": null,
     "avgCallSec": null,
     "shortCalls": 0,
-    "emailSent": 210,
+    "emailSent": 231,
     "conversationsSampled": 100,
     "error": null
    },

@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-18T21:37:52.653Z",
+ "synced": "2026-12-19T03:58:15.637Z",
  "source": "api",
  "clients": [
   {
@@ -11,12 +11,12 @@
    "plan": "SaaS · activated",
    "onboarded": "2026-01-27",
    "website": "https://culpepperlawgroup.com",
-   "totalContacts": 3618,
+   "totalContacts": 3619,
    "leads": {
-    "d30": 123,
-    "prev30": 171,
+    "d30": 118,
+    "prev30": 170,
     "trend": [
-     1,
+     0,
      39,
      0,
      1,
@@ -27,11 +27,11 @@
      0,
      0,
      2,
-     14,
+     15,
      4,
      2,
      2,
-     3,
+     2,
      0,
      0,
      1,
@@ -42,8 +42,8 @@
      0,
      2,
      0,
-     2,
      3,
+     2,
      2,
      2
     ],
@@ -117,9 +117,9 @@
    },
    "deliver": {
     "emailValidity": 100,
-    "emailCoverage": 64,
+    "emailCoverage": 63,
     "invalidEmails": 0,
-    "missingEmails": 1302,
+    "missingEmails": 1339,
     "bounceRate": null,
     "smsOptOutRate": null,
     "a2p": null,
@@ -135,7 +135,7 @@
     "callFailRate": null,
     "avgCallSec": null,
     "shortCalls": 0,
-    "emailSent": 242,
+    "emailSent": 241,
     "conversationsSampled": 100,
     "error": null
    },

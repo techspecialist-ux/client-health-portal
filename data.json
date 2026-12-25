@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-25T13:06:21.073Z",
+ "synced": "2026-12-25T22:29:57.114Z",
  "source": "api",
  "clients": [
   {
@@ -11,41 +11,41 @@
    "plan": "SaaS · activated",
    "onboarded": "2026-01-27",
    "website": "https://culpepperlawgroup.com",
-   "totalContacts": 3625,
+   "totalContacts": 3626,
    "leads": {
-    "d30": 65,
+    "d30": 66,
     "prev30": 229,
     "trend": [
-     8,
      0,
      0,
      0,
-     10,
-     7,
+     2,
+     14,
      4,
-     2,
-     2,
-     2,
-     0,
-     0,
-     2,
-     2,
-     2,
-     1,
-     2,
-     1,
-     1,
-     0,
      3,
      2,
      2,
+     0,
+     0,
+     1,
+     3,
+     2,
+     1,
+     2,
+     0,
+     2,
+     0,
+     2,
+     3,
+     2,
      2,
      0,
      0,
      0,
      2,
      1,
-     0
+     0,
+     1
     ],
     "trendPartial": true,
     "sources": [
@@ -69,25 +69,25 @@
     "topCampaign": null
    },
    "pipeline": {
-    "open": 1266,
-    "openValueSample": 121000,
+    "open": 1267,
+    "openValueSample": 122000,
     "openSampleSize": 100,
     "won30": 210,
     "lost30": 77,
     "wonValue": 458997,
     "avgDaysToClose": 2,
-    "stalled": 67,
+    "stalled": 66,
     "stalledSampled": true,
     "noValueCount": 84,
     "noValueSample": 100,
     "stages": [
      [
       "Family Law",
-      59
+      60
      ],
      [
       "Personal Injury",
-      14
+      13
      ],
      [
       "Bankruptcy Pipeline",
@@ -126,16 +126,16 @@
     "domainAuth": null
    },
    "comms": {
-    "smsSent": 96,
+    "smsSent": 98,
     "smsFailed": 7,
-    "smsFailRate": 7.3,
+    "smsFailRate": 7.1,
     "callTotal": 32,
     "callFailed": 3,
     "callAnswered": 29,
     "callFailRate": 9.4,
     "avgCallSec": 40,
     "shortCalls": 11,
-    "emailSent": 390,
+    "emailSent": 401,
     "conversationsSampled": 100,
     "error": null
    },

@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-29T23:07:27.486Z",
+ "synced": "2026-12-30T05:04:15.954Z",
  "source": "api",
  "clients": [
   {
@@ -13,12 +13,12 @@
    "website": "https://culpepperlawgroup.com",
    "totalContacts": 3634,
    "leads": {
-    "d30": 67,
-    "prev30": 220,
+    "d30": 65,
+    "prev30": 223,
     "trend": [
-     14,
+     15,
      4,
-     3,
+     2,
      2,
      2,
      0,
@@ -126,16 +126,16 @@
     "domainAuth": null
    },
    "comms": {
-    "smsSent": 105,
+    "smsSent": 107,
     "smsFailed": 7,
-    "smsFailRate": 6.7,
+    "smsFailRate": 6.5,
     "callTotal": 33,
     "callFailed": 3,
     "callAnswered": 30,
     "callFailRate": 9.1,
     "avgCallSec": 42,
     "shortCalls": 11,
-    "emailSent": 409,
+    "emailSent": 411,
     "conversationsSampled": 100,
     "error": null
    },

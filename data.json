@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-30T23:17:08.876Z",
+ "synced": "2026-12-31T05:08:17.293Z",
  "source": "api",
  "clients": [
   {
@@ -13,11 +13,11 @@
    "website": "https://culpepperlawgroup.com",
    "totalContacts": 3637,
    "leads": {
-    "d30": 68,
-    "prev30": 223,
+    "d30": 54,
+    "prev30": 225,
     "trend": [
      4,
-     3,
+     2,
      2,
      2,
      0,
@@ -76,7 +76,7 @@
     "lost30": 77,
     "wonValue": 455997,
     "avgDaysToClose": 2,
-    "stalled": 69,
+    "stalled": 70,
     "stalledSampled": true,
     "noValueCount": 85,
     "noValueSample": 100,

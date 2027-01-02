@@ -1,5 +1,5 @@
 {
- "synced": "2027-01-01T23:16:16.272Z",
+ "synced": "2027-01-02T04:57:31.657Z",
  "source": "api",
  "clients": [
   {
@@ -13,8 +13,8 @@
    "website": "https://culpepperlawgroup.com",
    "totalContacts": 3637,
    "leads": {
-    "d30": 50,
-    "prev30": 224,
+    "d30": 47,
+    "prev30": 213,
     "trend": [
      2,
      2,
